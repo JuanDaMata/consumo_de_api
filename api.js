@@ -1,0 +1,1 @@
+export const URL_DA_API = "https://jsonplaceholder.typicode.com/users";
